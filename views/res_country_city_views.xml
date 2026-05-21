@@ -1,0 +1,29 @@
+<odoo>
+    <data>
+        <!-- List View Inheritance -->
+        <record id="view_res_country_city_tree_inherit" model="ir.ui.view">
+            <field name="name">res.country.city.tree.inherit</field>
+            <field name="model">res.country.city</field>
+            <field name="inherit_id" ref="l10n_ve_location.view_res_country_city_tree"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="municipality_id" options="{'no_create': True, 'no_open': True}"/>
+                    <field name="parish_id" options="{'no_create': True, 'no_open': True}"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Form View Inheritance -->
+        <record id="view_res_country_city_form_inherit" model="ir.ui.view">
+            <field name="name">res.country.city.form.inherit</field>
+            <field name="model">res.country.city</field>
+            <field name="inherit_id" ref="l10n_ve_location.view_res_country_city_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='name']" position="after">
+                    <field name="municipality_id" options="{'no_create': True, 'no_open': True}"/>
+                    <field name="parish_id" options="{'no_create': True, 'no_open': True}"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

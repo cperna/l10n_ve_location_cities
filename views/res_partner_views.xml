@@ -1,0 +1,26 @@
+<odoo>
+    <data>
+        <record id="view_partner_form_ve_location_cities" model="ir.ui.view">
+            <field name="name">res.partner.form.ve.location.cities</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="l10n_ve_location.view_form_res_partner_inherited"/>
+            <field name="arch" type="xml">
+                <!-- Make municipality and parish_id optional in primary partner form view -->
+                <xpath expr="//field[@name='municipality']" position="attributes">
+                    <attribute name="required">0</attribute>
+                </xpath>
+                <xpath expr="//field[@name='parish_id']" position="attributes">
+                    <attribute name="required">0</attribute>
+                </xpath>
+
+                <!-- Make municipality and parish_id optional in child contacts form view -->
+                <xpath expr="//sheet/notebook/page[@name='contact_addresses']/field[@name='child_ids']/form//field[@name='municipality']" position="attributes">
+                    <attribute name="required">0</attribute>
+                </xpath>
+                <xpath expr="//sheet/notebook/page[@name='contact_addresses']/field[@name='child_ids']/form//field[@name='parish_id']" position="attributes">
+                    <attribute name="required">0</attribute>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>
