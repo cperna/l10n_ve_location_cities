@@ -1,6 +1,6 @@
 {
     'name': 'Venezuela - Cities Location',
-    'version': '19.0.1.0.0',
+    'version': '19.0.2.0.0',
     'category': 'Localization',
     'summary': 'Add and load Venezuelan cities to res.country.city, integrated with contacts',
     'description': """

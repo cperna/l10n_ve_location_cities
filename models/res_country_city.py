@@ -6,13 +6,16 @@ class ResCountryCity(models.Model):
 
     municipality_id = fields.Many2one(
         "res.country.municipality",
-        string="Municipality",
+        string="Municipio",
         domain="[('state_id', '=', state_id)]"
     )
     parish_id = fields.Many2one(
         "res.country.parish",
-        string="Parish",
+        string="Parroquia",
         domain="[('municipality_id', '=', municipality_id)]"
+    )
+    zipcode = fields.Char(
+        string="Código Postal"
     )
 
     @api.onchange("state_id")

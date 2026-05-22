@@ -5,6 +5,7 @@
             <field name="name">Caracas</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_1"/>
+            <field name="zipcode">1010</field>
         </record>
 
         <!-- Zulia -->
@@ -12,6 +13,7 @@
             <field name="name">Maracaibo</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_24"/>
+            <field name="zipcode">4001</field>
         </record>
 
         <!-- Carabobo -->
@@ -19,6 +21,7 @@
             <field name="name">Valencia</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_8"/>
+            <field name="zipcode">2001</field>
         </record>
 
         <!-- Lara -->
@@ -26,6 +29,7 @@
             <field name="name">Barquisimeto</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_13"/>
+            <field name="zipcode">3001</field>
         </record>
 
         <!-- Aragua -->
@@ -33,6 +37,7 @@
             <field name="name">Maracay</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_5"/>
+            <field name="zipcode">2101</field>
         </record>
 
         <!-- Bolívar -->
@@ -40,6 +45,7 @@
             <field name="name">Ciudad Guayana</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_7"/>
+            <field name="zipcode">8001</field>
         </record>
 
         <!-- Táchira -->
@@ -47,6 +53,7 @@
             <field name="name">San Cristóbal</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_20"/>
+            <field name="zipcode">5001</field>
         </record>
 
         <!-- Monagas -->
@@ -54,6 +61,7 @@
             <field name="name">Maturín</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_16"/>
+            <field name="zipcode">6201</field>
         </record>
 
         <!-- Anzoátegui -->
@@ -61,12 +69,14 @@
             <field name="name">Barcelona</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_3"/>
+            <field name="zipcode">6001</field>
         </record>
 
         <record id="city_ve_puerto_la_cruz" model="res.country.city">
             <field name="name">Puerto La Cruz</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_3"/>
+            <field name="zipcode">6023</field>
         </record>
 
         <!-- Sucre -->
@@ -74,6 +84,7 @@
             <field name="name">Cumaná</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_19"/>
+            <field name="zipcode">6101</field>
         </record>
 
         <!-- Mérida -->
@@ -81,6 +92,7 @@
             <field name="name">Mérida</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_14"/>
+            <field name="zipcode">5101</field>
         </record>
 
         <!-- Barinas -->
@@ -88,6 +100,7 @@
             <field name="name">Barinas</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_6"/>
+            <field name="zipcode">5201</field>
         </record>
 
         <!-- Portuguesa -->
@@ -95,12 +108,14 @@
             <field name="name">Guanare</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_18"/>
+            <field name="zipcode">3310</field>
         </record>
 
         <record id="city_ve_acarigua" model="res.country.city">
             <field name="name">Acarigua</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_18"/>
+            <field name="zipcode">3318</field>
         </record>
 
         <!-- Apure -->
@@ -108,6 +123,7 @@
             <field name="name">San Fernando de Apure</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_4"/>
+            <field name="zipcode">7001</field>
         </record>
 
         <!-- Falcón -->
@@ -115,12 +131,14 @@
             <field name="name">Coro</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_11"/>
+            <field name="zipcode">4101</field>
         </record>
 
         <record id="city_ve_punto_fijo" model="res.country.city">
             <field name="name">Punto Fijo</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_11"/>
+            <field name="zipcode">4102</field>
         </record>
 
         <!-- Miranda -->
@@ -128,18 +146,21 @@
             <field name="name">Los Teques</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_15"/>
+            <field name="zipcode">1201</field>
         </record>
 
         <record id="city_ve_guarenas" model="res.country.city">
             <field name="name">Guarenas</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_15"/>
+            <field name="zipcode">1212</field>
         </record>
 
         <record id="city_ve_guatire" model="res.country.city">
             <field name="name">Guatire</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_15"/>
+            <field name="zipcode">1211</field>
         </record>
 
         <!-- La Guaira -->
@@ -147,6 +168,7 @@
             <field name="name">La Guaira</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_22"/>
+            <field name="zipcode">1160</field>
         </record>
 
         <!-- Nueva Esparta -->
@@ -154,6 +176,7 @@
             <field name="name">Porlamar</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_17"/>
+            <field name="zipcode">6301</field>
         </record>
 
         <!-- Yaracuy -->
@@ -161,6 +184,7 @@
             <field name="name">San Felipe</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_23"/>
+            <field name="zipcode">3201</field>
         </record>
 
         <!-- Trujillo -->
@@ -168,12 +192,14 @@
             <field name="name">Trujillo</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_21"/>
+            <field name="zipcode">3102</field>
         </record>
 
         <record id="city_ve_valera" model="res.country.city">
             <field name="name">Valera</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_21"/>
+            <field name="zipcode">3101</field>
         </record>
 
         <!-- Cojedes -->
@@ -181,6 +207,7 @@
             <field name="name">San Carlos</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_9"/>
+            <field name="zipcode">2201</field>
         </record>
 
         <!-- Guárico -->
@@ -188,12 +215,14 @@
             <field name="name">Valle de la Pascua</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_12"/>
+            <field name="zipcode">2307</field>
         </record>
 
         <record id="city_ve_san_juan" model="res.country.city">
             <field name="name">San Juan de los Morros</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_12"/>
+            <field name="zipcode">2301</field>
         </record>
 
         <!-- Delta Amacuro -->
@@ -201,6 +230,7 @@
             <field name="name">Tucupita</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_10"/>
+            <field name="zipcode">6401</field>
         </record>
 
         <!-- Amazonas -->
@@ -208,6 +238,7 @@
             <field name="name">Puerto Ayacucho</field>
             <field name="country_id" ref="base.ve"/>
             <field name="state_id" ref="l10n_ve_location.res_country_state_2"/>
+            <field name="zipcode">7101</field>
         </record>
     </data>
 </odoo>
