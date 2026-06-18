@@ -22,6 +22,7 @@ Compatible with Odoo 19 and depends on the Venezuelan localization base module `
     'data': [
         'views/res_country_city_views.xml',
         'views/res_partner_views.xml',
+        'views/res_company_views.xml',
         'data/res_country_city_data.xml',
     ],
     'installable': True,
