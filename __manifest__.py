@@ -1,6 +1,6 @@
 {
     'name': 'Venezuela - Cities Location',
-    'version': '19.0.2.0.0',
+    'version': '20.0.1.0.0',
     'category': 'Localization',
     'summary': 'Add and load Venezuelan cities to res.country.city, integrated with contacts',
     'description': """
@@ -10,7 +10,7 @@ Adds and loads principal cities of Venezuela to the `res.country.city` model.
 Extends cities with optional municipality and parish links.
 Makes contacts' municipality and parish fields optional and auto-populates them when a city is selected.
 
-Compatible with Odoo 19 and depends on the Venezuelan localization base module `l10n_ve_location`.
+Compatible with Odoo 20 and depends on the Venezuelan localization base module `l10n_ve_location`.
     """,
     'author': 'Carlos Pernalete',
     'website': 'https://github.com/binaural-dev/odoo-venezuela',

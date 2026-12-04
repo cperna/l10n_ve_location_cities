@@ -3,7 +3,7 @@ from odoo import models, fields, api
 class ResCompany(models.Model):
     _inherit = "res.company"
 
-    city_id = fields.Many2one('res.country.city', related='partner_id.city_id', readonly=False)
+    city_id = fields.Many2one('res.city', related='partner_id.city_id', readonly=False)
     municipality = fields.Many2one('res.country.municipality', related='partner_id.municipality', readonly=False)
     parish_id = fields.Many2one('res.country.parish', related='partner_id.parish_id', readonly=False)
 

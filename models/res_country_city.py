@@ -2,7 +2,7 @@ from odoo import fields, models, api
 
 
 class ResCountryCity(models.Model):
-    _inherit = "res.country.city"
+    _inherit = "res.city"
 
     municipality_id = fields.Many2one(
         "res.country.municipality",
@@ -13,9 +13,6 @@ class ResCountryCity(models.Model):
         "res.country.parish",
         string="Parroquia",
         domain="[('municipality_id', '=', municipality_id)]"
-    )
-    zipcode = fields.Char(
-        string="Código Postal"
     )
 
     @api.onchange("state_id")
